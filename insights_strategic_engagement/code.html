@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Thought Leadership &amp; Contact | Hari Jandhyala</title>
+<!-- Google Fonts: Source Serif 4 for headlines, Inter for body -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary": "#1a365d", // Deeper navy from Executive Distinction
+                    "on-primary": "#ffffff",
+                    "secondary": "#775a19", // Refined gold
+                    "on-secondary": "#ffffff",
+                    "background": "#f6fafe",
+                    "surface": "#f6fafe",
+                    "surface-variant": "#e2e8f0",
+                    "on-surface": "#0f172a",
+                    "on-surface-variant": "#475569",
+                    "outline": "#cbd5e1",
+                    "outline-variant": "#e2e8f0",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-low": "#f0f4f8",
+                    "surface-container-high": "#e2e8f0",
+                    "success": "#10b981", // Success Green for vibrance
+                    "secondary-container": "#fef3c7",
+                    "on-secondary-container": "#92400e"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "1rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-mobile": "20px",
+                    "gutter": "24px",
+                    "base": "8px",
+                    "margin-desktop": "64px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "display": ["Source Serif 4", "serif"],
+                    "body": ["Inter", "sans-serif"]
+            },
+            "fontSize": {
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-md": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "headline-sm": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #f6fafe;
+            color: #0f172a;
+            overflow-x: hidden;
+            font-family: 'Inter', sans-serif;
+        }
+        h1, h2, h3, h4, .font-display {
+            font-family: 'Source Serif 4', serif;
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 32px;
+        }
+        .editorial-card {
+            background: #ffffff;
+            border-top: 4px solid #1a365d;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+        }
+        .editorial-card:hover {
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+            transform: translateY(-2px);
+        }
+        .input-minimal {
+            border: none;
+            border-bottom: 2px solid #e2e8f0;
+            background: transparent;
+            padding: 12px 0;
+            transition: border-color 0.3s ease;
+        }
+        .input-minimal:focus {
+            outline: none;
+            border-bottom: 2px solid #1a365d;
+            box-shadow: none;
+        }
+        .chat-bubble-user {
+            border-radius: 16px 16px 0 16px;
+        }
+        .chat-bubble-ai {
+            border-radius: 16px 16px 16px 0;
+        }
+    </style>
+</head>
+<body class="selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 bg-white/90 backdrop-blur-md border-b border-outline-variant/50">
+<div class="flex justify-between items-center h-20 px-margin-desktop max-w-container-max mx-auto">
+<div class="font-display text-headline-sm text-primary tracking-tight">
+                Hari Jandhyala
+            </div>
+<div class="hidden md:flex items-center gap-2">
+<a class="font-body text-label-md uppercase tracking-wider px-4 py-2 text-on-surface-variant hover:text-primary transition-colors" href="#">Home</a>
+<a class="font-body text-label-md uppercase tracking-wider px-4 py-2 text-on-surface-variant hover:text-primary transition-colors" href="#">About</a>
+<a class="font-body text-label-md uppercase tracking-wider px-4 py-2 text-on-surface-variant hover:text-primary transition-colors" href="#">Experience</a>
+<a class="font-body text-label-md uppercase tracking-wider px-4 py-2 text-on-surface-variant hover:text-primary transition-colors" href="#">Programs</a>
+<a class="font-body text-label-md uppercase tracking-wider px-4 py-2 text-primary font-bold border-b-2 border-primary" href="#">Thought Leadership</a>
+<a class="font-body text-label-md uppercase tracking-wider px-4 py-2 text-on-surface-variant hover:text-primary transition-colors" href="#">Contact</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-3 font-label-md text-label-md uppercase tracking-widest hover:bg-primary/90 transition-all">
+                Schedule a Consultation
+            </button>
+</div>
+</nav>
+<main class="pt-32 pb-20">
+<!-- Hero Section -->
+<section class="px-margin-desktop max-w-container-max mx-auto mb-20">
+<div class="max-w-3xl">
+<span class="font-body text-label-md text-secondary uppercase tracking-[0.25em] mb-4 block">Insights &amp; Vision</span>
+<h1 class="text-display-lg mb-6 text-on-surface">Navigating the Future of Enterprise Technology</h1>
+<p class="text-body-lg text-on-surface-variant leading-relaxed font-body">
+                    A curated collection of strategies, case studies, and perspectives on digital transformation, data governance, and organizational resilience for the modern executive.
+                </p>
+</div>
+</section>
+<!-- Editorial Article Grid -->
+<section class="px-margin-desktop max-w-container-max mx-auto mb-32">
+<div class="bento-grid">
+<!-- Featured Article -->
+<div class="col-span-12 md:col-span-8 group relative overflow-hidden editorial-card p-12 flex flex-col justify-between min-h-[550px]">
+<div class="absolute inset-0 opacity-5 group-hover:opacity-10 transition-opacity pointer-events-none">
+<div class="w-full h-full bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBw1y2sf1XtRUzuBd4psP25tytIMwqa9gSVwIUvSsMYuK--ODyHmueo3VjzPiT7h2jrD0O5STXp1ikMKeXdSEeOPJbcUkmRMPVxavaOg4wDBJi2BsIsfYfooaGtlxMuiaqamosCFaVeovA7YXOPZhTlgwHaiiMuKrboIQg7Nch8FqFoA41LoL9qAzIZh6vsCpaG5MyF1Cjp8_ZzGZctAtaUKkNGWLRRO_3TZ62ka7rqDbbuhFzSed4jj6ozQOiKS_ZTmtfjxwMQho8')"></div>
+</div>
+<div class="relative z-10">
+<span class="font-body text-label-md text-primary bg-primary/5 px-3 py-1 mb-8 inline-block uppercase tracking-widest border-l-2 border-primary">Featured Analysis</span>
+<h2 class="text-headline-md md:text-[40px] mb-6 text-on-surface leading-tight max-w-xl">MDM Best Practices: Building the Golden Record for Multi-National Entities</h2>
+<p class="font-body text-body-md text-on-surface-variant max-w-lg mb-8 leading-relaxed">
+                            Master Data Management is no longer just a technical exercise; it's a strategic imperative. Explore how to unify fragmented data across global silos to drive real-time decision making in complex business environments.
+                        </p>
+</div>
+<div class="relative z-10">
+<button class="group/btn flex items-center gap-3 font-label-md text-label-md uppercase tracking-widest text-primary font-bold">
+                            Read Full Insight 
+                            <span class="material-symbols-outlined transition-transform group-hover/btn:translate-x-1">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Secondary Article 1 -->
+<div class="col-span-12 md:col-span-4 editorial-card p-8 flex flex-col justify-between">
+<div>
+<span class="font-body text-label-md text-on-surface-variant/70 mb-6 block uppercase tracking-widest">Digital Strategy</span>
+<h3 class="text-headline-sm mb-4 leading-snug">Modernizing Legacy Systems Without Disruption</h3>
+<p class="font-body text-body-md text-on-surface-variant mb-6">
+                            Strategies for phased decommissioning and middleware integration in complex enterprise environments.
+                        </p>
+</div>
+<a class="font-label-md text-label-md text-primary font-bold hover:text-secondary transition-colors inline-flex items-center gap-2" href="#">
+                        Download Whitepaper <span class="material-symbols-outlined text-[18px]">download</span>
+</a>
+</div>
+<!-- Secondary Article 2 -->
+<div class="col-span-12 md:col-span-4 editorial-card p-8 flex flex-col justify-between">
+<div>
+<span class="font-body text-label-md text-on-surface-variant/70 mb-6 block uppercase tracking-widest">Governance</span>
+<h3 class="text-headline-sm mb-4 leading-snug">The ROI of Data Privacy: Beyond Compliance</h3>
+<p class="font-body text-body-md text-on-surface-variant mb-6">
+                            How trust-based data architecture becomes a competitive advantage in the modern regulatory landscape.
+                        </p>
+</div>
+<a class="font-label-md text-label-md text-primary font-bold hover:text-secondary transition-colors" href="#">Read Post</a>
+</div>
+<!-- Secondary Article 3 -->
+<div class="col-span-12 md:col-span-4 editorial-card p-8 flex flex-col justify-between">
+<div>
+<span class="font-body text-label-md text-on-surface-variant/70 mb-6 block uppercase tracking-widest">AI Innovation</span>
+<h3 class="text-headline-sm mb-4 leading-snug">Operationalizing AI at Scale in Fortune 500s</h3>
+<p class="font-body text-body-md text-on-surface-variant mb-6">
+                            A framework for moving from pilot projects to enterprise-wide generative AI implementation.
+                        </p>
+</div>
+<a class="font-label-md text-label-md text-primary font-bold hover:text-secondary transition-colors" href="#">View Case Study</a>
+</div>
+<!-- Callout Card -->
+<div class="col-span-12 md:col-span-4 editorial-card p-8 flex flex-col justify-between bg-primary text-on-primary !border-secondary">
+<div>
+<span class="font-body text-label-md text-secondary mb-6 block uppercase tracking-widest">Keynote Speaker</span>
+<h3 class="text-headline-sm mb-4 text-white leading-snug">Upcoming Keynote: The Intelligent Enterprise</h3>
+<p class="font-body text-body-md opacity-80 mb-6">
+                            Join Hari at the Global Tech Summit as he discusses the next decade of ERP evolution and cognitive automation.
+                        </p>
+</div>
+<a class="font-label-md text-label-md text-secondary hover:text-white transition-colors flex items-center gap-2" href="#">
+                        Register Interest <span class="material-symbols-outlined text-[18px]">event</span>
+</a>
+</div>
+</div>
+</section>
+<!-- AI Assistant Chat Section -->
+<section class="bg-surface-container-low py-32 mb-32 border-y border-outline-variant/30">
+<div class="px-margin-desktop max-w-container-max mx-auto">
+<div class="flex flex-col lg:flex-row gap-20 items-center">
+<div class="lg:w-1/2">
+<span class="font-body text-label-md text-secondary uppercase tracking-[0.25em] mb-4 block">Interactive Knowledge</span>
+<h2 class="text-display-lg mb-8 leading-tight">Hari's AI Assistant</h2>
+<p class="text-body-lg text-on-surface-variant mb-10 leading-relaxed font-body">
+                            Have specific questions about Hari's methodology or experience? Our specialized AI agent is trained on Hari's public works and consulting philosophy to provide immediate, context-aware responses.
+                        </p>
+<ul class="space-y-6">
+<li class="flex items-center gap-4 text-body-md text-on-surface font-body">
+<span class="material-symbols-outlined text-success">check_circle</span>
+                                Inquiry about specific enterprise case studies
+                            </li>
+<li class="flex items-center gap-4 text-body-md text-on-surface font-body">
+<span class="material-symbols-outlined text-success">check_circle</span>
+                                Questions on digital transformation frameworks
+                            </li>
+<li class="flex items-center gap-4 text-body-md text-on-surface font-body">
+<span class="material-symbols-outlined text-success">check_circle</span>
+                                Direct consulting availability &amp; booking
+                            </li>
+</ul>
+</div>
+<div class="lg:w-1/2 w-full">
+<div class="bg-white rounded-lg overflow-hidden flex flex-col h-[520px] shadow-2xl border border-outline-variant">
+<!-- Chat Header -->
+<div class="bg-primary p-6 flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded bg-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-white">smart_toy</span>
+</div>
+<div>
+<div class="text-white font-bold font-body text-body-md">HJ-Assistant</div>
+<div class="text-white/70 text-caption font-body flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-success"></span> Online &amp; Secure
+                                        </div>
+</div>
+</div>
+<button class="text-white/60 hover:text-white transition-colors">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</div>
+<!-- Chat Content -->
+<div class="flex-1 p-8 space-y-6 overflow-y-auto bg-surface-container-low/30 font-body">
+<div class="flex flex-col items-start">
+<div class="chat-bubble-ai bg-white border border-outline-variant p-4 max-w-[85%] text-body-md text-on-surface shadow-sm">
+                                        Hello. I am Hari's virtual executive assistant. How may I assist with your inquiry today?
+                                    </div>
+<span class="text-caption text-on-surface-variant mt-2 ml-1 opacity-60">10:05 AM</span>
+</div>
+<div class="flex flex-col items-end">
+<div class="chat-bubble-user bg-primary text-white p-4 max-w-[85%] text-body-md shadow-md">
+                                        Can you tell me more about his approach to MDM for global firms?
+                                    </div>
+<span class="text-caption text-on-surface-variant mt-2 mr-1 opacity-60">10:06 AM</span>
+</div>
+<div class="flex flex-col items-start">
+<div class="chat-bubble-ai bg-white border border-outline-variant p-4 max-w-[85%] text-body-md text-on-surface shadow-sm">
+                                        Hari's approach emphasizes a 'Data-First' architecture, focusing on unifying disparate sources into a single source of truth while maintaining rigorous governance protocols.
+                                    </div>
+<span class="text-caption text-on-surface-variant mt-2 ml-1 opacity-60">10:06 AM</span>
+</div>
+</div>
+<!-- Chat Input -->
+<div class="p-6 border-t border-outline-variant bg-white">
+<div class="flex items-center gap-4">
+<input class="flex-1 bg-surface-container-low border-none rounded-lg px-6 py-4 focus:ring-2 focus:ring-primary/20 text-body-md font-body" placeholder="Ask a question..." type="text"/>
+<button class="w-12 h-12 rounded bg-primary text-on-primary flex items-center justify-center hover:bg-primary/90 transition-all shadow-lg">
+<span class="material-symbols-outlined">send</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Official Contact Section -->
+<section class="px-margin-desktop max-w-container-max mx-auto mb-32" id="contact">
+<div class="flex flex-col lg:flex-row gap-margin-desktop">
+<div class="lg:w-1/3">
+<h2 class="text-display-lg mb-10 text-primary">Get in Touch</h2>
+<div class="space-y-12">
+<div>
+<h4 class="font-body text-label-md text-secondary uppercase tracking-[0.2em] mb-6">Professional Channels</h4>
+<div class="space-y-6">
+<a class="flex items-center gap-5 group" href="mailto:contact@harijandhyala.com">
+<div class="w-12 h-12 rounded bg-white border border-outline flex items-center justify-center group-hover:border-primary group-hover:bg-primary/5 transition-all">
+<span class="material-symbols-outlined text-primary">mail</span>
+</div>
+<div class="flex flex-col">
+<span class="text-caption text-on-surface-variant uppercase tracking-tighter">Email</span>
+<span class="font-body text-body-md text-on-surface font-semibold group-hover:text-primary transition-colors">contact@harijandhyala.com</span>
+</div>
+</a>
+<a class="flex items-center gap-5 group" href="tel:+15551234567">
+<div class="w-12 h-12 rounded bg-white border border-outline flex items-center justify-center group-hover:border-primary group-hover:bg-primary/5 transition-all">
+<span class="material-symbols-outlined text-primary">call</span>
+</div>
+<div class="flex flex-col">
+<span class="text-caption text-on-surface-variant uppercase tracking-tighter">Office</span>
+<span class="font-body text-body-md text-on-surface font-semibold group-hover:text-primary transition-colors">+1 (555) 123-4567</span>
+</div>
+</a>
+</div>
+</div>
+<div>
+<h4 class="font-body text-label-md text-secondary uppercase tracking-[0.2em] mb-6">Global Networks</h4>
+<a class="flex items-center gap-5 group" href="#">
+<div class="w-12 h-12 rounded bg-white border border-outline flex items-center justify-center group-hover:border-primary group-hover:bg-primary/5 transition-all">
+<svg class="w-5 h-5 fill-primary" viewbox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path></svg>
+</div>
+<span class="font-body text-body-md text-on-surface font-semibold group-hover:text-primary transition-colors">LinkedIn Professional Profile</span>
+</a>
+</div>
+<div class="p-8 border-l-4 border-secondary bg-white shadow-sm italic font-display text-on-surface-variant text-lg">
+                            "Strategic transformation requires both the vision to see the destination and the discipline to manage the journey."
+                        </div>
+</div>
+</div>
+<div class="lg:w-2/3">
+<div class="bg-white p-12 shadow-xl border border-outline-variant/50 rounded-lg">
+<form class="space-y-12">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<div class="flex flex-col">
+<label class="font-body text-label-md text-on-surface-variant uppercase mb-2 tracking-widest">Full Name</label>
+<input class="input-minimal font-body text-body-md" placeholder="Johnathan Doe" type="text"/>
+</div>
+<div class="flex flex-col">
+<label class="font-body text-label-md text-on-surface-variant uppercase mb-2 tracking-widest">Corporate Email</label>
+<input class="input-minimal font-body text-body-md" placeholder="exec@corporation.com" type="email"/>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<div class="flex flex-col">
+<label class="font-body text-label-md text-on-surface-variant uppercase mb-2 tracking-widest">Nature of Inquiry</label>
+<select class="input-minimal font-body text-body-md appearance-none cursor-pointer">
+<option>Strategic Consulting</option>
+<option>Keynote Speaking</option>
+<option>Board Advisory</option>
+<option>Other</option>
+</select>
+</div>
+<div class="flex flex-col">
+<label class="font-body text-label-md text-on-surface-variant uppercase mb-2 tracking-widest">Subject</label>
+<input class="input-minimal font-body text-body-md" placeholder="Executive Partnership" type="text"/>
+</div>
+</div>
+<div class="flex flex-col">
+<label class="font-body text-label-md text-on-surface-variant uppercase mb-2 tracking-widest">Message</label>
+<textarea class="input-minimal font-body text-body-md" placeholder="Detail your strategic objectives..." rows="4"></textarea>
+</div>
+<div class="flex flex-col md:flex-row items-center gap-8 pt-4">
+<button class="bg-primary text-on-primary px-12 py-5 font-label-md text-label-md uppercase tracking-[0.25em] hover:bg-primary/95 transition-all flex items-center justify-center gap-3 shadow-lg" type="submit">
+                                    Submit Inquiry <span class="material-symbols-outlined text-sm">send</span>
+</button>
+<div class="flex items-center gap-3 text-success font-body text-label-md uppercase tracking-wider">
+<span class="w-2 h-2 rounded-full bg-success animate-pulse"></span>
+                                    System active &amp; secure
+                                </div>
+</div>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-20 bg-primary text-white border-t border-outline-variant/10">
+<div class="flex flex-col md:flex-row justify-between items-start px-margin-desktop max-w-container-max mx-auto gap-16">
+<div class="max-w-md">
+<div class="font-display text-headline-sm text-secondary mb-6">Hari Jandhyala</div>
+<p class="font-body text-body-md text-white/70 mb-8 leading-relaxed">
+                    Driving global technology initiatives through strategic leadership and uncompromising technical excellence in the digital age.
+                </p>
+<p class="font-body text-caption text-white/40 uppercase tracking-widest">
+                    © 2024 Hari Jandhyala. Senior Technology Executive.
+                </p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-16">
+<div>
+<h5 class="font-body text-label-md text-white uppercase tracking-widest mb-8 border-b border-white/10 pb-2">Navigation</h5>
+<ul class="space-y-4 font-body">
+<li><a class="text-white/60 hover:text-secondary transition-colors" href="#">Home</a></li>
+<li><a class="text-white/60 hover:text-secondary transition-colors" href="#">Experience</a></li>
+<li><a class="text-white/60 hover:text-secondary transition-colors" href="#">Insights</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-body text-label-md text-white uppercase tracking-widest mb-8 border-b border-white/10 pb-2">Policy</h5>
+<ul class="space-y-4 font-body">
+<li><a class="text-white/60 hover:text-secondary transition-colors" href="#">Privacy</a></li>
+<li><a class="text-white/60 hover:text-secondary transition-colors" href="#">Terms</a></li>
+</ul>
+</div>
+<div class="col-span-2 md:col-span-1">
+<h5 class="font-body text-label-md text-white uppercase tracking-widest mb-8 border-b border-white/10 pb-2">Connect</h5>
+<ul class="space-y-4 font-body">
+<li><a class="text-white/60 hover:text-secondary transition-colors flex items-center gap-2" href="#">LinkedIn <span class="material-symbols-outlined text-[14px]">open_in_new</span></a></li>
+<li><a class="text-white/60 hover:text-secondary transition-colors flex items-center gap-2" href="#">Email <span class="material-symbols-outlined text-[14px]">mail</span></a></li>
+</ul>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        // Smooth scroll implementation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+
+        // Simple Chat Interaction Mockup
+        const chatInput = document.querySelector('input[placeholder="Ask a question..."]');
+        const chatBtn = document.querySelector('button .material-symbols-outlined:contains("send")')?.parentElement;
+        const chatContainer = document.querySelector('.overflow-y-auto');
+
+        if(chatBtn) {
+            chatBtn.addEventListener('click', () => {
+                const text = chatInput.value.trim();
+                if(text) {
+                    const userMsg = document.createElement('div');
+                    userMsg.className = 'flex flex-col items-end';
+                    userMsg.innerHTML = `
+                        <div class="chat-bubble-user bg-primary text-white p-4 max-w-[85%] text-body-md shadow-md">${text}</div>
+                        <span class="text-caption text-on-surface-variant mt-2 mr-1 opacity-60">Just now</span>
+                    `;
+                    chatContainer.appendChild(userMsg);
+                    chatInput.value = '';
+                    chatContainer.scrollTop = chatContainer.scrollHeight;
+
+                    setTimeout(() => {
+                        const aiMsg = document.createElement('div');
+                        aiMsg.className = 'flex flex-col items-start';
+                        aiMsg.innerHTML = `
+                            <div class="chat-bubble-ai bg-white border border-outline-variant p-4 max-w-[85%] text-body-md text-on-surface shadow-sm">Thank you. I am processing your request through Hari's strategic framework and will have a detailed response shortly.</div>
+                            <span class="text-caption text-on-surface-variant mt-2 ml-1 opacity-60">Just now</span>
+                        `;
+                        chatContainer.appendChild(aiMsg);
+                        chatContainer.scrollTop = chatContainer.scrollHeight;
+                    }, 800);
+                }
+            });
+        }
+    </script>
+</body></html>
